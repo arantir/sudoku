@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Базовые стили для приложения -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Цвета темы будут наследоваться из colors.xml -->
+    </style>
+
+    <!-- Стиль для TableRow -->
+    <style name="tableRow">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+
+    <!-- Стиль для ячеек с цифрами на игровом поле -->
+    <style name="sudokuCellTV">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_margin">2.1dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:text"></item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/cell_blue</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+      
+    <!-- Стиль для кнопок -->
+    <style name="button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_margin">0.5dp</item>
+        <item name="android:background">@color/white</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/primary_dark_blue</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:paddingVertical">2dp</item>
+    </style>
+
+    <!-- Стиль для сектора игры (3x3 ячейки) -->
+    <style name="sudokuSectorTL">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@drawable/sector_background</item>
+        <item name="android:layout_margin">0.5dp</item>
+        <item name="android:stretchColumns">*</item>
+    </style>
+
+    <!-- Стиль для Table Layout для внешних панелей (системные кнопки, игровое поле, кнопки ввода) -->
+    <style name="sudokuExternalTL">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_margin">2dp</item>
+        <item name="android:padding">2dp</item>
+        <item name="android:stretchColumns">*</item>
+    </style>
+</resources>

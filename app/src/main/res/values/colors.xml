@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные цвета приложения -->
+    <color name="primary_blue">#2196F3</color>              <!-- Основной синий цвет для верхней панели -->
+    <color name="primary_dark_blue">#1976D2</color>         <!-- Темно-синий для границ секторов -->
+    <color name="cell_blue">#1565C0</color>                 <!-- Синий цвет текста ячеек -->
+    <color name="background_white">#FFFFFF</color>          <!-- Белый фон основного экрана -->
+    <color name="input_panel_gray">#E0E0E0</color>          <!-- Серый фон панели ввода -->
+    <color name="white">#FFFFFF</color>                     <!-- Белый цвет текста/элементов -->
+    <color name="cell_background">#FFFFFF</color>           <!-- Белый фон ячеек -->
+    <color name="cell_border">#BDBDBD</color>               <!-- Серый цвет границ между ячейками -->
+    <color name="fixed_cell_color">#000000</color>          <!-- Черный цвет для фиксированных (исходных) ячеек -->
+    <color name="user_cell_color">#1565C0</color>           <!-- Синий цвет для ячеек, заполненных пользователем -->
+    <color name="selected_cell_background">#FFEB3B</color>  <!-- Желтый фон для выбранной ячейки -->
+    <color name="cell_background_RED">#FF0000</color>       <!-- Красный фон ячеек -->
+</resources>

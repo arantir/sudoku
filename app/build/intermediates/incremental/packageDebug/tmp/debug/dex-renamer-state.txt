@@ -1,0 +1,4 @@
+#Tue Oct 21 10:46:25 YEKT 2025
+base.0=G\:\\maul ad\\androidPrj\\sudoku\\app\\build\\intermediates\\dex\\debug\\mergeDexDebug\\classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

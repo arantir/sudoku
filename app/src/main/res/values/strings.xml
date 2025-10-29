@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">My Sudoku App</string>
+    <string name="hello_text">Sudoku!</string>
+</resources>

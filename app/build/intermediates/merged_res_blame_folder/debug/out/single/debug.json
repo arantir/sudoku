@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "G:\\maul ad\\androidPrj\\sudoku\\app\\build\\intermediates\\res\\merged\\debug\\drawable_sector_background.xml.flat",
+        "source": "G:\\maul ad\\androidPrj\\sudoku\\app\\src\\main\\res\\drawable\\sector_background.xml"
+    },
+    {
+        "merged": "G:\\maul ad\\androidPrj\\sudoku\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_start.xml.flat",
+        "source": "G:\\maul ad\\androidPrj\\sudoku\\app\\src\\main\\res\\layout\\activity_start.xml"
+    },
+    {
+        "merged": "G:\\maul ad\\androidPrj\\sudoku\\app\\build\\intermediates\\res\\merged\\debug\\drawable_textview_background.xml.flat",
+        "source": "G:\\maul ad\\androidPrj\\sudoku\\app\\src\\main\\res\\drawable\\textview_background.xml"
+    },
+    {
+        "merged": "G:\\maul ad\\androidPrj\\sudoku\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_game.xml.flat",
+        "source": "G:\\maul ad\\androidPrj\\sudoku\\app\\src\\main\\res\\layout\\activity_game.xml"
+    },
+    {
+        "merged": "G:\\maul ad\\androidPrj\\sudoku\\app\\build\\intermediates\\res\\merged\\debug\\drawable_button_background.xml.flat",
+        "source": "G:\\maul ad\\androidPrj\\sudoku\\app\\src\\main\\res\\drawable\\button_background.xml"
+    }
+]

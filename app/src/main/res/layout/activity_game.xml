@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_white">
+
+    <!-- Верхняя панель с кнопкой возврата и обновления -->
+    <TableLayout
+        android:layout_weight="1"
+        android:background="@color/primary_blue"
+        style="@style/sudokuExternalTL">
+
+        <TableRow style="@style/tableRow">
+            <Button
+                android:id="@+id/backButton"
+                android:text="←"
+                style="@style/button" />
+            <View android:layout_weight="1" />
+            <View android:layout_weight="1" />
+            <View android:layout_weight="1" />
+            <Button
+                android:id="@+id/checkButton"
+                android:text="?"
+                style="@style/button" />
+            <View android:layout_weight="1" />
+            <View android:layout_weight="1" />
+            <View android:layout_weight="1" />
+            <Button
+                android:id="@+id/refreshButton"
+                android:text="⟳"
+                style="@style/button" />
+        </TableRow>
+    </TableLayout>
+
+    <!-- Игровое поле -->
+    <TableLayout
+        android:layout_weight="9"
+        android:background="@color/background_white"
+        style="@style/sudokuExternalTL">
+
+        <!-- Строка для секторов 1 2 3 -->
+        <TableRow style="@style/tableRow">
+            <!-- Сектор 1 -->
+            <TableLayout style="@style/sudokuSectorTL">
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_00" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_01" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_02" style="@style/sudokuCellTV" />
+                </TableRow>
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_10" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_11" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_12" style="@style/sudokuCellTV" />
+                </TableRow>
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_20" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_21" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_22" style="@style/sudokuCellTV" />
+                </TableRow>
+            </TableLayout>
+            <!-- Сектор 2 -->
+            <TableLayout style="@style/sudokuSectorTL">
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_03" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_04" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_05" style="@style/sudokuCellTV" />
+                </TableRow>
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_13" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_14" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_15" style="@style/sudokuCellTV" />
+                </TableRow>
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_23" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_24" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_25" style="@style/sudokuCellTV" />
+                </TableRow>
+            </TableLayout>
+            <!-- Сектор 3 -->
+            <TableLayout style="@style/sudokuSectorTL">
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_06" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_07" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_08" style="@style/sudokuCellTV" />
+                </TableRow>
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_16" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_17" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_18" style="@style/sudokuCellTV" />
+                </TableRow>
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_26" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_27" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_28" style="@style/sudokuCellTV" />
+                </TableRow>
+            </TableLayout>
+        </TableRow>
+        <!-- Строка для секторов 4 5 6 -->
+        <TableRow style="@style/tableRow">
+            <!-- Сектор 4 -->
+            <TableLayout style="@style/sudokuSectorTL">
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_30" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_31" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_32" style="@style/sudokuCellTV" />
+                </TableRow>
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_40" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_41" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_42" style="@style/sudokuCellTV" />
+                </TableRow>
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_50" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_51" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_52" style="@style/sudokuCellTV" />
+                </TableRow>
+            </TableLayout>
+            <!-- Сектор 5 -->
+            <TableLayout style="@style/sudokuSectorTL">
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_33" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_34" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_35" style="@style/sudokuCellTV" />
+                </TableRow>
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_43" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_44" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_45" style="@style/sudokuCellTV" />
+                </TableRow>
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_53" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_54" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_55" style="@style/sudokuCellTV" />
+                </TableRow>
+            </TableLayout>
+            <!-- Сектор 6 -->
+            <TableLayout style="@style/sudokuSectorTL">
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_36" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_37" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_38" style="@style/sudokuCellTV" />
+                </TableRow>
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_46" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_47" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_48" style="@style/sudokuCellTV" />
+                </TableRow>
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_56" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_57" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_58" style="@style/sudokuCellTV" />
+                </TableRow>
+            </TableLayout>
+        </TableRow>
+        <!-- Строка для секторов 7 8 9 -->
+        <TableRow style="@style/tableRow">
+            <!-- Сектор 7 -->
+            <TableLayout style="@style/sudokuSectorTL">
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_60" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_61" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_62" style="@style/sudokuCellTV" />
+                </TableRow>
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_70" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_71" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_72" style="@style/sudokuCellTV" />
+                </TableRow>
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_80" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_81" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_82" style="@style/sudokuCellTV" />
+                </TableRow>
+            </TableLayout>
+            <!-- Сектор 8 -->
+            <TableLayout style="@style/sudokuSectorTL">
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_63" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_64" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_65" style="@style/sudokuCellTV" />
+                </TableRow>
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_73" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_74" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_75" style="@style/sudokuCellTV" />
+                </TableRow>
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_83" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_84" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_85" style="@style/sudokuCellTV" />
+                </TableRow>
+            </TableLayout>
+            <!-- Сектор 9 -->
+            <TableLayout style="@style/sudokuSectorTL">
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_66" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_67" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_68" style="@style/sudokuCellTV" />
+                </TableRow>
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_76" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_77" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_78" style="@style/sudokuCellTV" />
+                </TableRow>
+                <TableRow style="@style/tableRow">
+                    <TextView android:id="@+id/cell_86" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_87" style="@style/sudokuCellTV" />
+                    <TextView android:id="@+id/cell_88" style="@style/sudokuCellTV" />
+                </TableRow>
+            </TableLayout>
+        </TableRow>
+    </TableLayout>
+
+    <!-- Панель цифр для ввода -->
+    <TableLayout
+        android:layout_weight="1"
+        android:background="@color/input_panel_gray"
+        style="@style/sudokuExternalTL">
+
+        <TableRow style="@style/tableRow">
+            <Button android:id="@+id/number1" android:text="1" style="@style/button" />
+            <Button android:id="@+id/number2" android:text="2" style="@style/button" />
+            <Button android:id="@+id/number3" android:text="3" style="@style/button" />
+            <Button android:id="@+id/number4" android:text="4" style="@style/button" />
+            <Button android:id="@+id/number5" android:text="5" style="@style/button" />
+            <Button android:id="@+id/number6" android:text="6" style="@style/button" />
+            <Button android:id="@+id/number7" android:text="7" style="@style/button" />
+            <Button android:id="@+id/number8" android:text="8" style="@style/button" />
+            <Button android:id="@+id/number9" android:text="9" style="@style/button" />
+            <Button android:id="@+id/clearButton" android:text="X" style="@style/button" />
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
